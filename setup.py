@@ -99,10 +99,10 @@ setup(
     # Dependencies
     install_requires=[
         "nassl>=5.1,<6",
-        "cryptography>=2.6,<42",
+        "cryptography>=2.6,<50",
         "tls-parser>=2,<3",
         "pydantic>=1.10,<2.4",
-        "pyOpenSSL>=23,<24",
+        "pyOpenSSL>=23,<27",
     ],
     # cx_freeze info for Windows builds with Python embedded
     options={"build_exe": {"packages": ["cffi", "cryptography"], "include_files": get_include_files()}},
